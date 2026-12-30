@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "janbam.seatbelt",
+	"version": "0.1.0",
+	"title": "Context seatbelt",
+	"description": "Tells an agent twice that its context window fills up, so it can move on in time, and compacts earlier than Pi Roam would if it doesn't.",
+	"icon": "history",
+	"requires": ["pi.harness", "pi.sessions"]
+}

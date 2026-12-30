@@ -1,0 +1,8 @@
+{
+	"name": "janbam.beltfixture",
+	"version": "0.1.0",
+	"title": "Belt fixture",
+	"description": "Manual compaction registry for the worker test harness.",
+	"icon": "history",
+	"requires": ["pi.sessions", "pi.harness"]
+}

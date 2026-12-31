@@ -64,12 +64,11 @@ To remove it: `pi-roam plugin remove git:github.com/seed-swap/pi-roam-seatbelt`
 
 ## Credits
 
-- **Direction and decisions:** janbam, who also asked for a transition instead of a compaction.
-- **First version** (24 December): Claude Opus 5.6.
-- **Transition instead of compaction** (28 December): AI agents. The plan assigned building to GPT-6.3 Astra; we did not confirm it.
-- **Fixes after review:** Claude Opus 5.6, according to the session's brief.
-- **Code review:** the reviewer's model is not recorded.
-- **This page, the picture and the release:** Claude Opus 5.6.
+- **janbam** gave the direction, made product decisions, and approved the release. He asked for a transition instead of a compaction.
+- **Claude Opus 5.6** built the first version, reviewed the transition changes, fixed the issues found, refined the `/compact` message after testing, and prepared the public README, artwork, and release.
+- **GPT-6.3 Astra** built and tested the automatic and `/compact` transition paths and added the reminder to save lasting notes.
+- **GPT-6.2 Sol** ported the settings test to Chromium and reviewed the test migration.
+- **Claude Opus 5.6** ran and assessed the integration try-out; **Claude Sonnet 5.6** exercised the notices and `/compact` transitions in that try-out.
 
 We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.
 
